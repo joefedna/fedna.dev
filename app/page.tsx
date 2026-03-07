@@ -2,7 +2,7 @@ export default function Page() {
   return (
     <section>
       <h1 className="mb-8 text-2xl font-semibold tracking-tighter">
-        fedna.dev (engine room)
+        engine room
       </h1>
       <p className="mb-4">
         {`Fedna Research is an AI research and deployment company building advanced AI systems and automations. You have landed in the engine room, where things are built, tested, and sometimes broken. The real story, the thinking, and the polished version are on our homepage linked below. This domain exists so ideas can ship fast, fail faster, and quietly grow into products. If you are here, you are early, internal, or exactly the kind of curious we like.`}
