@@ -9,8 +9,8 @@ import { baseUrl } from './sitemap'
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
   title: {
-    default: 'Fedna Research',
-    template: '%s | Fedna Research',
+    default: 'fedna.dev',
+    template: '%s | fedna.dev',
   },
   description: 'This Is Not the Website.',
   openGraph: {
@@ -22,11 +22,11 @@ export const metadata: Metadata = {
     type: 'website',
   },
   robots: {
-    index: true,
-    follow: true,
+    index: false,
+    follow: false,
     googleBot: {
-      index: true,
-      follow: true,
+      index: false,
+      follow: false,
       'max-video-preview': -1,
       'max-image-preview': 'large',
       'max-snippet': -1,

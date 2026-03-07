@@ -1,5 +1,3 @@
-import { baseUrl } from 'app/sitemap'
-
 export const dynamic = 'force-static'
 
 export default function robots() {
@@ -7,8 +5,8 @@ export default function robots() {
     rules: [
       {
         userAgent: '*',
+        disallow: '/',
       },
     ],
-    sitemap: `${baseUrl}/sitemap.xml`,
   }
 }

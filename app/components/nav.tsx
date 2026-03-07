@@ -1,8 +1,8 @@
 import Link from 'next/link'
 
 const navItems = {
-  'https://fednaresearch.com/': {
-    name: 'Fedna Research',
+  '/': {
+    name: 'fedna.dev',
   },
 }
 
