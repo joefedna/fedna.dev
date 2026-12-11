@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "fedna-dev",
+  "compatibility_date": "2026-12-11",
+  // Static export: `next build` with GITHUB_PAGES=true writes plain files to out/.
+  "build": { "command": "GITHUB_PAGES=true pnpm exec next build" },
+  "assets": {
+    "directory": "./out",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  "observability": { "enabled": true }
+}
