@@ -5,7 +5,7 @@ _Last updated 2026-12-11._
 ## How it deploys
 
 - **Host:** Cloudflare Workers (Fedna Research account), Worker `fedna-dev`, serving a static export. Railway and the GitHub Pages workflow are retired.
-- **Automatic:** once the Worker is connected to this repo in the Cloudflare dashboard (Workers & Pages → fedna-dev → Settings → Build), every push to `main` deploys. Build command: leave empty. Deploy command: `npx wrangler deploy` (wrangler.jsonc runs the build itself).
+- **Automatic:** this repo is connected to the `fedna-dev` Worker (Cloudflare dashboard → Workers & Pages → fedna-dev → Settings → Build). Every push to `main` builds and deploys. Build command: leave empty (`wrangler.jsonc` runs the build). Deploy command: `npx wrangler deploy`.
 - **By hand:**
   ```bash
   set -a; source ~/Projects/Deployments/deploy.env; set +a   # CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID
