@@ -1,6 +1,9 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "fedna-dev",
+  // Only reachable on its custom domain(s); no workers.dev or preview URLs.
+  "workers_dev": false,
+  "preview_urls": false,
   "compatibility_date": "2026-12-11",
   // Static export: `next build` with GITHUB_PAGES=true writes plain files to out/.
   "build": { "command": "GITHUB_PAGES=true pnpm exec next build" },
